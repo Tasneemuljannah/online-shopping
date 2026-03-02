@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Food Items">
+    <title>Food Items | فوڈ آئٹمز</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: var(--clr-pink) !important;
+            color: var(--clr-bg) !important;
+        }
+
+        .nav-logo {
+            background-color: var(--clr-bg) !important;
+            color: var(--clr-pink) !important;
+        }
+
+        .hamburger span {
+            background: var(--clr-bg) !important;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.3) !important;
+            box-shadow: 0 15px 35px rgba(28, 51, 52, 0.2) !important;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.2) !important;
+            border: 1px solid rgba(255, 255, 255, 0.4) !important;
+            color: var(--clr-bg) !important;
+        }
+
+        .card:hover {
+            background: rgba(255, 255, 255, 0.4) !important;
+            border-color: rgba(28, 51, 52, 0.3) !important;
+        }
+
+        /* Specific text colors */
+        .urdu-text {
+            color: var(--clr-bg) !important;
+        }
+
+        .eng-text {
+            color: var(--clr-bg) !important;
+            opacity: 0.9 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="blob blob-2" style="background: var(--clr-bg); opacity: 0.1;"></div>
+    <div class="blob blob-3" style="background: white; opacity: 0.2;"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo"
+            style="text-decoration: none; display: flex; align-items: center; justify-content: center; font-weight: bold;">←</a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main class="hero" style="min-height: auto; padding-top: 2rem;">
+        <div class="glass-panel" style="animation: slideUpFade 0.8s ease-out forwards;">
+            <div class="panel-header"
+                style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(28,51,52,0.2); padding-bottom: 1rem;">
+                <h3 class="urdu-text"
+                    style="font-family: var(--font-ur); font-size: 2.2rem; margin: 0; padding-bottom: 0.3em; padding-top: 0.2em;">
+                    فوڈ آئٹمز</h3>
+                <h3 class="eng-text"
+                    style="font-family: var(--font-en); font-size: 1.5rem; margin: 0; font-weight: 500;">Premium Food
+                    Items</h3>
+            </div>
+
+            <div class="product-cards"
+                style="margin-top: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+
+                <!-- Desi Ghee -->
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('desi-ghee.png'); background-size: cover; background-position: center; height: 200px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                        <p class="urdu-text"
+                            style="font-family: var(--font-ur); font-size: 1.6rem; margin-bottom: 0.2rem; padding-bottom: 0.3em;">
+                            دیسی گھی</p>
+                        <span class="eng-text" style="font-size: 1.1rem; font-weight: 600;">Desi Ghee</span>
+                    </div>
+                </div>
+
+                <!-- Pickle -->
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('pickle.png'); background-size: cover; background-position: center; height: 200px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                        <p class="urdu-text"
+                            style="font-family: var(--font-ur); font-size: 1.6rem; margin-bottom: 0.2rem; padding-bottom: 0.3em;">
+                            اچار</p>
+                        <span class="eng-text" style="font-size: 1.1rem; font-weight: 600;">Pickle</span>
+                    </div>
+                </div>
+
+                <!-- Talbina -->
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('talbina.png'); background-size: cover; background-position: center; height: 200px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                        <p class="urdu-text"
+                            style="font-family: var(--font-ur); font-size: 1.6rem; margin-bottom: 0.2rem; padding-bottom: 0.3em;">
+                            تلبینہ</p>
+                        <span class="eng-text" style="font-size: 1.1rem; font-weight: 600;">Talbina</span>
+                    </div>
+                </div>
+
+                <!-- Honey -->
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('honey.png'); background-size: cover; background-position: center; height: 200px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                        <p class="urdu-text"
+                            style="font-family: var(--font-ur); font-size: 1.6rem; margin-bottom: 0.2rem; padding-bottom: 0.3em;">
+                            شہد</p>
+                        <span class="eng-text" style="font-size: 1.1rem; font-weight: 600;">Honey</span>
+                    </div>
+                </div>
+
+                <!-- Panjeeri -->
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('panjeeri.png'); background-size: cover; background-position: center; height: 200px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                        <p class="urdu-text"
+                            style="font-family: var(--font-ur); font-size: 1.6rem; margin-bottom: 0.2rem; padding-bottom: 0.3em;">
+                            پنجیری</p>
+                        <span class="eng-text" style="font-size: 1.1rem; font-weight: 600;">Panjeeri</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
